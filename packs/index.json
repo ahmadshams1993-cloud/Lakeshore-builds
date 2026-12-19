@@ -1,0 +1,18 @@
+{
+ "packs": [
+  {
+   "name": "batch2",
+   "version": 1,
+   "size": 42572404,
+   "url": "https://raw.githubusercontent.com/ahmadshams1993-cloud/lakeshore-builds/main/packs/batch2.pck",
+   "cars": [
+    "nimbus",
+    "stratus",
+    "regent",
+    "corsair",
+    "tempest",
+    "ridgeback"
+   ]
+  }
+ ]
+}

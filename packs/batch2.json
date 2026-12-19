@@ -1,0 +1,204 @@
+{
+ "name": "batch2",
+ "version": 1,
+ "cars": {
+  "nimbus": {
+   "name": "Nimbus",
+   "maker": "Hoshiro",
+   "price": 9000,
+   "rep": 0,
+   "desc": "Tiny two-tone city box. Barely any power, but it darts through gaps nothing else fits.",
+   "stats": {
+    "power": 75.0,
+    "mass": 760.0,
+    "grip": 0.95,
+    "top": 150.0,
+    "drive": "fwd",
+    "steer": 1.3,
+    "drift": 0.7,
+    "brake": 0.95
+   },
+   "shape": {
+    "length": 3.4,
+    "width": 1.48,
+    "wheelbase": 1.598,
+    "wheel_r": 0.27,
+    "belt": 0.85,
+    "hood": 0.8,
+    "roof": 1.561,
+    "nose": 0.6,
+    "tail": 0.8,
+    "cab_start": 0.3,
+    "cab_end": 0.8,
+    "ws": 0.15,
+    "rw": 0.0,
+    "style": "sedan"
+   }
+  },
+  "stratus": {
+   "name": "Stratus Wagon",
+   "maker": "Halvorsen",
+   "price": 26000,
+   "rep": 1,
+   "desc": "Long-roof family hauler on gold wheels. More grip than it has any right to.",
+   "stats": {
+    "power": 240.0,
+    "mass": 1520.0,
+    "grip": 1.02,
+    "top": 225.0,
+    "drive": "awd",
+    "steer": 0.95,
+    "drift": 0.85,
+    "brake": 1.0
+   },
+   "shape": {
+    "length": 4.8,
+    "width": 1.78,
+    "wheelbase": 2.61,
+    "wheel_r": 0.33,
+    "belt": 0.85,
+    "hood": 0.8,
+    "roof": 1.294,
+    "nose": 0.6,
+    "tail": 0.8,
+    "cab_start": 0.3,
+    "cab_end": 0.8,
+    "ws": 0.15,
+    "rw": 0.0,
+    "style": "sedan"
+   }
+  },
+  "regent": {
+   "name": "Regent",
+   "maker": "Castellan",
+   "price": 68000,
+   "rep": 3,
+   "desc": "Fastback luxury sedan. Heavy, silent, and faster than it looks.",
+   "stats": {
+    "power": 420.0,
+    "mass": 1950.0,
+    "grip": 1.0,
+    "top": 265.0,
+    "drive": "awd",
+    "steer": 0.9,
+    "drift": 0.8,
+    "brake": 1.05
+   },
+   "shape": {
+    "length": 5.1,
+    "width": 1.9,
+    "wheelbase": 2.981,
+    "wheel_r": 0.36,
+    "belt": 0.85,
+    "hood": 0.8,
+    "roof": 1.23,
+    "nose": 0.6,
+    "tail": 0.8,
+    "cab_start": 0.3,
+    "cab_end": 0.8,
+    "ws": 0.15,
+    "rw": 0.0,
+    "style": "sedan"
+   }
+  },
+  "corsair": {
+   "name": "Corsair GT",
+   "maker": "Valcari",
+   "price": 82000,
+   "rep": 3,
+   "desc": "Gunmetal grand tourer. Long bonnet, short deck, planted at any speed.",
+   "stats": {
+    "power": 460.0,
+    "mass": 1560.0,
+    "grip": 1.1,
+    "top": 300.0,
+    "drive": "rwd",
+    "steer": 1.0,
+    "drift": 0.95,
+    "brake": 1.1
+   },
+   "shape": {
+    "length": 4.6,
+    "width": 1.95,
+    "wheelbase": 2.617,
+    "wheel_r": 0.35,
+    "belt": 0.85,
+    "hood": 0.8,
+    "roof": 1.096,
+    "nose": 0.6,
+    "tail": 0.8,
+    "cab_start": 0.3,
+    "cab_end": 0.8,
+    "ws": 0.15,
+    "rw": 0.0,
+    "style": "sedan"
+   }
+  },
+  "tempest": {
+   "name": "Tempest X",
+   "maker": "Aurelia",
+   "price": 240000,
+   "rep": 5,
+   "desc": "Track-bred hypercar with a wing you could land on. Nothing here is faster.",
+   "stats": {
+    "power": 780.0,
+    "mass": 1250.0,
+    "grip": 1.25,
+    "top": 350.0,
+    "drive": "awd",
+    "steer": 1.05,
+    "drift": 0.9,
+    "brake": 1.25
+   },
+   "shape": {
+    "length": 4.7,
+    "width": 2.0,
+    "wheelbase": 2.706,
+    "wheel_r": 0.35,
+    "belt": 0.85,
+    "hood": 0.8,
+    "roof": 0.895,
+    "nose": 0.6,
+    "tail": 0.8,
+    "cab_start": 0.3,
+    "cab_end": 0.8,
+    "ws": 0.15,
+    "rw": 0.0,
+    "style": "sedan"
+   }
+  },
+  "ridgeback": {
+   "name": "Ridgeback",
+   "maker": "Brennholt",
+   "price": 22000,
+   "rep": 1,
+   "desc": "Boxy off-roader on knobbly tyres. Tall, slow, unstoppable over kerbs.",
+   "stats": {
+    "power": 190.0,
+    "mass": 1900.0,
+    "grip": 0.85,
+    "top": 170.0,
+    "drive": "awd",
+    "steer": 0.8,
+    "drift": 1.0,
+    "brake": 0.9
+   },
+   "shape": {
+    "length": 4.1,
+    "width": 1.8,
+    "wheelbase": 2.378,
+    "wheel_r": 0.4,
+    "belt": 0.85,
+    "hood": 0.8,
+    "roof": 2.08,
+    "nose": 0.6,
+    "tail": 0.8,
+    "cab_start": 0.3,
+    "cab_end": 0.8,
+    "ws": 0.15,
+    "rw": 0.0,
+    "style": "sedan"
+   }
+  }
+ }
+}
